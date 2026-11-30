@@ -3,17 +3,18 @@
 Ao usar o Parar de Apostar você concorda com estes termos. Se não concordar, não use o app.
 
 ## Para quem é
-Para pessoas maiores de 18 anos que querem parar ou diminuir as apostas.
+Para pessoas maiores de 18 anos que querem parar ou diminuir um hábito ou vício, como apostas, cigarro, álcool, uso excessivo de redes sociais ou de jogos, pornografia ou compras por impulso.
 
 ## O que o app é e o que não é
 - É uma ferramenta de apoio pessoal: contador, botão de vontade, organização de dívidas, metas e contatos de ajuda.
 - Não é tratamento, não é dispositivo médico e não substitui psicólogo, médico ou outro profissional de saúde.
 - Em crise ou risco à vida, ligue 188 (CVV) ou 192 (SAMU).
+- Parar de beber de uma vez pode causar sintomas fortes em quem bebe muito há muito tempo. Antes de parar, fale com um médico ou procure um CAPS AD.
 - Não é aconselhamento financeiro. A ordem sugerida para pagar as dívidas é só uma forma de organizar e não garante nenhum resultado.
 - Os valores "ficaram com você" e as metas são estimativas a partir do que você informou.
 
 ## Serviços de terceiros
-Os contatos da tela Ajuda (CVV, SAMU, SUS, Jogadores Anônimos e outros) são serviços independentes. Eles podem mudar de número, endereço ou horário sem aviso.
+Os contatos da tela Ajuda (CVV, SAMU, SUS, Jogadores Anônimos, Alcoólicos Anônimos e outros) são serviços independentes. Eles podem mudar de número, endereço ou horário sem aviso.
 
 ## Preço
 O app é gratuito. O botão de vontade, a tela de ajuda e os contatos de crise serão sempre gratuitos. Se recursos pagos forem criados, as condições aparecerão antes da compra e valerá a Política de Reembolso.
@@ -33,4 +34,4 @@ Valem as leis do Brasil. Eventuais conflitos podem ser resolvidos no foro do seu
 ## Contato
 Vinicius Ferronato, viciusgamestudio@gmail.com.
 
-Última atualização: 27 de novembro de 2026.
+Última atualização: 30 de novembro de 2026.

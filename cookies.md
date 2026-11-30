@@ -13,4 +13,4 @@ Se algum dia usarmos cookies ou tecnologia parecida, esta política será atuali
 
 Contato: viciusgamestudio@gmail.com.
 
-Última atualização: 27 de novembro de 2026.
+Última atualização: 30 de novembro de 2026.

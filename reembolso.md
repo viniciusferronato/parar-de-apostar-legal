@@ -10,4 +10,4 @@ Hoje o Parar de Apostar é 100% gratuito. Não existe nenhuma cobrança, então 
 - Depois disso, e até 7 dias após a compra (direito de arrependimento, art. 49 do Código de Defesa do Consumidor), basta escrever para viciusgamestudio@gmail.com que devolvemos o valor integral.
 - Cobrança duplicada, indevida ou recurso que não funcionou: escreva para viciusgamestudio@gmail.com e resolvemos.
 
-Última atualização: 27 de novembro de 2026.
+Última atualização: 30 de novembro de 2026.

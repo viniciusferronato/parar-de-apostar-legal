@@ -6,7 +6,7 @@ Resumo: o Parar de Apostar não coleta, não envia, não vende e não compartilh
 O app é mantido por Vinicius Ferronato, pessoa física, que atua como controlador nos termos da Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD). Contato: viciusgamestudio@gmail.com.
 
 ## Quais dados o app guarda
-- O que você digita: quanto costumava apostar por semana, quando começou, sua razão para parar, sua meta, suas dívidas e pagamentos.
+- O que você digita: qual hábito quer largar (apostas, cigarro ou vape, álcool, redes sociais, pornografia, compras por impulso, jogos ou outro), quanto ele custava em dinheiro ou tempo por semana, quando começou, sua razão para parar, sua meta, suas dívidas e pagamentos.
 - O que você registra: vontades vencidas, recaídas (com valor e gatilho, se você quiser informar).
 - Suas preferências: horário do lembrete e se o PIN está ligado.
 Parte disso é dado pessoal sensível ligado à saúde (art. 11 da LGPD). Por isso o app foi feito para que esses dados nunca saiam do aparelho.
@@ -50,4 +50,4 @@ O app não acessa a internet. Usamos as proteções do Android, PIN opcional com
 ## Mudanças nesta política
 Avisaremos dentro do app quando esta política mudar. Se um recurso futuro precisar enviar algum dado, ele será opcional, explicado antes e só funcionará com o seu consentimento.
 
-Última atualização: 27 de novembro de 2026.
+Última atualização: 30 de novembro de 2026.
